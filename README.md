@@ -16,6 +16,14 @@ Public website repository for TriMicroCluster, an evolving instrument for autono
 
 Each documentation page includes an optional **Reading layout** control for larger text and more spacing. Text remains selectable; diagrams have descriptions.
 
+- [Grid](grid.html): historical gestures, Nudge and visual feedback
+- [Recording & Mastering](recording.html): studio photographs, envelope traces and stereo capture
+- [Core / FG orchestration](generative.html): the November ensemble, observed hour and long-duration report
+- [Acoustic research](acoustics.html): difference tones, pitch and sample-register study
+- [Audiovisual research](av.html): observe-only visual research
+
+V2 editorial revision, 27 November 2026. The original hero artwork and all existing image assets are retained. Shared `v2.css` and `v2-home.css` extend the original design. Navigation links are static.
+
 ## Evidence and editorial policy
 
 - **Recorded:** a decision or listening outcome explicitly present in development discussions.
@@ -30,7 +38,7 @@ The 'AI and Dyslexia' account is explicitly a **first-person draft for approval*
 
 This is a **website and documentation repository**, not a public TriMicroCluster instrument release.
 
-- **Core:** intended for later open release after compatibility and licence work.
+- **Core / FG:** one community-facing programme; Fully Generative is a mode of Core. Release follows compatibility and licence work.
 - **Advanced:** artist-specific system; documented but not offered for public source download.
 
 No TMC Advanced code, private backup or unapproved sample libraries are stored in this repository.

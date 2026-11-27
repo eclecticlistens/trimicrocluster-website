@@ -7,7 +7,7 @@
 <meta name="description" content="Inside a TriMicroCluster recording: shared ENV pulses create a heartbeat-like rhythm across Drone and SubHarm, while opening the BugBrand low-pass gate reveals multi-note passages.">
 <title>Two Voices, One Pulse | TriMicroCluster</title>
 <link rel="stylesheet" href="docs.css">
-<link rel="stylesheet" href="editorial.css">
+<link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="v2.css">
 <script defer src="reader.js"></script>
 <style>
 .record-intro{display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:34px;align-items:start;margin:8px 0 27px}
@@ -43,7 +43,7 @@
 </head>
 <body>
 <a class="skip-link" href="#article">Skip to the article</a>
-<header><div class="head frame"><a class="brand" href="index.html"><strong>Tri</strong><i>Micro</i>Cluster</a><button class="read-toggle" data-reading-toggle type="button" aria-pressed="false" hidden>Reading layout</button><nav aria-label="Site navigation"><a href="instrument.html">Instrument</a><a href="architecture.html">Architecture</a><a href="grid.html">Grid</a><a href="process.html">AI &amp; Dyslexia</a><a href="editions.html">Editions</a><a href="journal.html">Journal</a><a href="research.html">Research</a><a href="listen.html" aria-current="page">Listen</a></nav></div></header>
+<header><div class="head frame"><a class="brand" href="index.html"><strong>Tri</strong><i>Micro</i>Cluster</a><button class="read-toggle" data-reading-toggle type="button" aria-pressed="false" hidden>Reading layout</button><nav aria-label="Site navigation"><a href="instrument.html">Instrument</a><a href="architecture.html">Architecture</a><a href="grid.html">Grid</a><a href="process.html">AI &amp; Dyslexia</a><a href="editions.html">Editions</a><a href="listen.html">Listen</a><a href="recording.html" aria-current="page">Recording</a><a href="journal.html">Journal</a><a href="research.html">Research</a></nav></div></header>
 <main class="frame">
 <div class="breadcrumbs"><a href="index.html">Home</a> / <a href="listen.html">Listen</a> / Behind the recording</div>
 <section class="hero">
@@ -105,7 +105,7 @@
 <p class="reader-footnote">The two envelope events appeared closely aligned on the oscilloscope. No precise offset is claimed here. The <strong>blue scope trace</strong> belongs to SubHarm even though the <strong>physical audio patch cable is red</strong>: scope colours and cable colours serve different purposes.</p>
 <h2 id="recorded">Capturing the performance</h2>
 <p>The voices joined the wider live mix on the Teenage Engineering TX-6, where level moves and effects could be performed as the piece unfolded. The TP-7 captured the resulting stereo recording. This means the balance changes are part of the performance itself, rather than something reconstructed later from isolated stems.</p>
-<p>A further experiment is to pass that stereo recording through the TL Audio Fat Track, using a gentle digital compressor in its master insert loop, and record the result back onto the TP-7. The aim isn't to make the music aggressively loud: it's to see whether very light processing can bring the piece together while keeping its quieter details intact.</p>
+<p>The subsequent 7–8 November discussions settled on a simpler balanced stereo route through the TL Audio Fat Track. The earlier RCA-to-one-channel arrangement was set aside after a phase problem. Compression and EQ were initially bypassed. The musical aim was to preserve detail, not maximise loudness; final mastering and individual release approval remain separate.</p>
 <h2 id="release">A recording to spend time with</h2>
 <div class="release-strip glass">
 <h3>Coming to Bandcamp</h3>
@@ -113,10 +113,10 @@
 </div>
 <p>The title and release details will follow the music rather than the other way round. For now, this page shares part of the process behind the recording.</p>
 <h2 id="details">For those interested in the signal flow</h2>
-<p>The following is a practical outline of the additional mastering path being explored. It sits alongside the performance notes rather than describing a step already used on the recorded piece.</p>
+<p>The following is the later agreed capture route. It describes the November setup, not a claim that every recording has passed through it.</p><figure class="figure glass v2-figure"><h3>Balanced stereo analogue capture</h3><ol class="v2-flow"><li><strong>Bitwig</strong><span>Original stereo WAV</span></li><li><strong>SSL 2+</strong><span>Balanced TRS outputs 1 and 2</span></li><li><strong>TL Audio Fat Track</strong><span>Separate mono LINE channels 1 and 2; EQ/compression initially bypassed</span></li><li><strong>TP-7</strong><span>Fat Track MAIN L/R to stereo input; capture the result</span></li><li><strong>Ozone 9</strong><span>Final digital mastering after listening and level checks</span></li></ol><figcaption>Route established in the 7–8 November discussions. A finished release master is not implied.</figcaption></figure><p>Noise and gain staging remained under investigation, especially during quiet passages.</p>
 <details class="detail-panel glass">
-<summary>Show the Bitwig / SSL 2+ / Fat Track / TP-7 mastering connections</summary>
-<p>In this proposed setup, the original stereo WAV plays from Bitwig into the TL Audio Fat Track. The Fat Track's stereo master insert sends the mix to Bitwig for compression, then receives it back before the final stereo signal is recorded onto the TP-7.</p>
+<summary>Earlier proposed Bitwig compressor insert — historical experiment</summary>
+<p>In the earlier, subsequently superseded proposal, the original stereo WAV plays from Bitwig into the TL Audio Fat Track. The Fat Track's stereo master insert sends the mix to Bitwig for compression, then receives it back before the final stereo signal is recorded onto the TP-7.</p>
 <figure class="wiring-photo glass">
 <img src="assets/images/tmc-ssl-fat-track-tp7-cabling.webp" width="1120" height="1417" loading="lazy" alt="Colour-coded mastering diagram with Mac and Bitwig, SSL 2+, TL Audio Fat Track and TP-7. Blue denotes original WAV playback to Fat Track channels 1 and 2; orange denotes master insert send to SSL inputs 1 and 2; purple denotes processed return to Fat Track; green denotes final stereo recording to TP-7.">
 <figcaption>Visual overview of the proposed Bitwig mastering insert. This is a schematic illustration rather than a port-accurate hardware photograph: use the connection table below for actual socket labels and cable routing.</figcaption>
@@ -133,8 +133,8 @@
 </tbody></table>
 <p>Bitwig uses one stereo track for the original WAV (output 3/4) and a second, input-monitored stereo track for compression (input and output 1/2). SSL direct monitoring is disabled for the loop. Levels and the final recorded true peaks still need to be checked before any release master is approved.</p>
 </details>
-<p class="reader-footnote">The analogue voice patch above is drawn from the artist's performance notes. The extra hybrid mastering route is an experiment under consideration, not a claim about how this particular recording was already mastered.</p>
+<p class="reader-footnote">The analogue voice patch is drawn from the artist’s performance notes. The older insert diagram is retained as historical context, not the recommended current route. The later chain and mastering intention do not establish that an individual release is complete.</p>
 <p class="next-reading"><a href="listen.html">Listening studies →</a> · <a href="journal.html">Development journal →</a></p>
 </article></div></main>
-<footer class="footer frame"><div>TriMicroCluster · Instrument, music and creative process.<br>Recording article · November 2026.</div><div><a href="index.html">Home</a><a href="listen.html">Listen</a><a href="process.html">Creative process</a></div></footer>
+<footer class="footer frame"><div><a class="brand" href="index.html"><strong>Tri</strong><i>Micro</i>Cluster</a><p>Instrument, music and creative process.</p></div><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="process.html">Creative process</a><a href="research.html">References</a><a href="listen.html">Listening</a><a href="recording.html">Recording</a></nav></footer>
 </body></html>

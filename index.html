@@ -1,13 +1,11 @@
 ---
 ---
 {%- comment -%}
-The approved homepage is retained verbatim in _includes/tmc-home-base.html.
-These small build-time inserts add Grid navigation and a feature without
-redesigning the original aluminium/orange page. GitHub Pages renders plain HTML.
+The approved homepage artwork and identity are retained in _includes/tmc-home-base.html.
+The V2 include now contains the consistent navigation. This wrapper inserts
+the existing Grid feature. GitHub Pages renders plain HTML.
 {%- endcomment -%}
 {%- capture home -%}{%- include tmc-home-base.html -%}{%- endcapture -%}
-{%- capture nav_old -%}<a href="architecture.html">Architecture</a>{%- endcapture -%}
-{%- capture nav_new -%}<a href="architecture.html">Architecture</a><a href="grid.html">Grid</a>{%- endcapture -%}
 {%- capture extra_styles -%}<style>
 /* The Grid feature follows, rather than displaces, the main AI/dyslexia feature. */
 .grid-feature-home{margin-top:24px;padding:30px 34px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
@@ -24,4 +22,4 @@ redesigning the original aluminium/orange page. GitHub Pages renders plain HTML.
 <section id="grid-performance" class="wrap" aria-labelledby="grid-feature-title"><div class="glass grid-feature-home"><div><span class="eyebrow accent">Playing the instrument</span><h2 id="grid-feature-title">The Grid: seeing and steering.</h2><p>Read the light, find the reference and offer a small suggestion. Explore the 128-button map, the AOS brightness hierarchy and a temporary nudge that influences upcoming notes without moving Anchor.</p><a class="foot-link" href="grid.html">Explore the Grid &amp; visual feedback →</a></div><div class="grid-feature-key"><p><strong>See the relationship</strong>Anchor remains the brightest reference.</p><p><strong>Make a gesture</strong>Selection, Nudge and Shimmer have distinct intentions.</p><p><strong>Let it unfold</strong>A nudge respects the Conductor's silence.</p></div></div></section>
 <section id="process-essay"
 {%- endcapture -%}
-{{- home | replace_first: nav_old, nav_new | replace_first: '</head>', extra_styles | replace_first: '<section id="process-essay"', grid_feature -}}
+{{- home | replace_first: '</head>', extra_styles | replace_first: '<section id="process-essay"', grid_feature -}}
