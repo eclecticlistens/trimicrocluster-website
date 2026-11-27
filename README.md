@@ -6,6 +6,8 @@ Public website repository for TriMicroCluster, an evolving instrument for autono
 
 ## Reading the documentation
 
+[Complete article index](archive.html) — every article is directly accessible; the optional filter searches titles and descriptions.
+
 - [Instrument](instrument.html): musical purpose and the October 2026 eight-layer Advanced snapshot
 - [Architecture](architecture.html): the Conductor, temporal organisation, and Anchor / Orbit / Shimmer
 - [Dyslexia, AI & Creative Process](process.html): first-person draft, development method and documented before/after case
