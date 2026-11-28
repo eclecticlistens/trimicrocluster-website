@@ -1,6 +1,6 @@
-# TriMicroCluster — website and living archive
+# TriMicroCluster — Practice-Based Research in Experimental Music, Autonomous Composition and Human–AI Collaboration
 
-Public website repository for TriMicroCluster, an evolving instrument for autonomous composition.
+Public website and living archive for an independent artistic research project. TriMicroCluster, an evolving instrument for autonomous composition, sits at the centre of this practice-based investigation, spanning instrument design, experimental composition, microtonality, acoustic research, sound synthesis, audiovisual exploration and human–AI collaboration.
 
 **Website:** https://eclecticlistens.github.io/trimicrocluster-website/
 
