@@ -26,3 +26,6 @@
     try { localStorage.setItem(key, String(document.body.classList.contains('reading'))); } catch (_) {}
   });
 })();
+
+/* Optional privacy-aware analytics. Disabled until a public site code is configured. */
+(()=>{const s=document.createElement("script");s.src="tmc-analytics.js";s.defer=true;document.head.appendChild(s);})();

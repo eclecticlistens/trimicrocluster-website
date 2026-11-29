@@ -1,0 +1,13 @@
+/* Optional first-party configuration; no tracking requests while the code is empty. */
+(function(){
+"use strict";
+const config=document.createElement("script");config.src="analytics-config.js";config.async=true;
+config.onload=function(){
+const code=String(window.TMC_ANALYTICS_CODE||"").trim();if(!/^[a-z0-9][a-z0-9-]{1,60}$/.test(code))return;
+if(navigator.doNotTrack==="1"||window.doNotTrack==="1"||navigator.globalPrivacyControl===true)return;
+const pending=[];
+window.tmcAnalyticsEvent=function(name,title){if(!/^volume-01-[a-z0-9-]+$/.test(name))return;const e={path:name,title:title,event:true,referrer:""};if(window.goatcounter&&typeof window.goatcounter.count==="function")window.goatcounter.count(e);else pending.push(e);};
+window.goatcounter={path:function(){let p=location.pathname;return p.replace(/\/(?:index|algorithmic)\.html$/,"/");},referrer:function(r){if(new URLSearchParams(location.search).get("source")==="research-pdf")return "Research PDF";try{return r?new URL(r).origin:"";}catch(e){return "";}}};
+const s=document.createElement("script");s.async=true;s.setAttribute("data-goatcounter","https://"+code+".goatcounter.com/count");s.src="https://gc.zgo.at/count.js";s.onload=function(){for(const e of pending)if(typeof window.goatcounter.count==="function")window.goatcounter.count(e);pending.length=0;};document.head.appendChild(s);
+};document.head.appendChild(config);
+}());
