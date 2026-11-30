@@ -1,2 +1,3 @@
-/* Set to the public site code from your own GoatCounter account. Empty = analytics disabled. Never put an API key here. */
-window.TMC_ANALYTICS_CODE = "";
+/* Public GoatCounter site code confirmed by Nick on 30 November 2026. */
+/* Leave empty to disable analytics. Never put an API key here. */
+window.TMC_ANALYTICS_CODE = "trimicrocluster";
