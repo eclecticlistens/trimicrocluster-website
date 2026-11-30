@@ -14,7 +14,7 @@ Attach the unchanged final WAV to public release tag `studies-in-algorithmic-com
 
 The publication source is `2026-11-30_105826_000.wav`: 24-bit / 48 kHz stereo PCM, 1637.865333 seconds, 471705292 bytes. Preserve its samples and channel order. Do not transcode to MP3 or add a compressed fallback. The WAV exceeds GitHub's individual repository-file limit, so it belongs in release assets rather than Git history.
 
-`study-config.js` contains only public asset URLs, duration and PDF page count. `assets/publications/take-01-cues.json` provides 14 listening notes on the final WAV clock, with approximately one-second alignment precision.
+`study-config.js` contains only public asset URLs, duration and PDF page count. `assets/publications/take-01-cues.json` provides 13 listening notes on the final WAV clock, with approximately one-second alignment precision. The final Sweep Horns event is omitted from the listening guide because the closing fade leaves too little time for it to make an audible impression.
 
 ## Listening behaviour
 

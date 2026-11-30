@@ -148,17 +148,6 @@
       "layer": "Tonal 1",
       "text": "Tonal 1 starts its logged EPiano DX7 passage. Listen for a further change in the lead voice while the shared harmonic setting remains Orris.",
       "pdfPage": 8
-    },
-    {
-      "id": "sweep-horns",
-      "time": 1607.202,
-      "end": 1632.202,
-      "displayTime": "26:47",
-      "title": "Sweep Horns near the close",
-      "subsystem": "FG / Tonal 2",
-      "layer": "Tonal 2",
-      "text": "Tonal 2 plays its first logged Sweep Horns note near the end of this master. Listen for the late change of colour within the closing fade.",
-      "pdfPage": 8
     }
   ]
 }
