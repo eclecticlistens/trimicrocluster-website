@@ -62,7 +62,18 @@
     script.src = "https://gc.zgo.at/count.js";
     script.async = true;
     script.onload = function () {
-      if (!window.goatcounter || typeof window.goatcounter.count !== "function") { disable("blocked"); return; }
+      if (!window.goatcounter || typeof window.goatcounter.count !== "function" || typeof window.goatcounter.url !== "function") { disable("blocked"); return; }
+      // GoatCounter includes location.search separately from path; strip it before transport.
+      const buildURL = window.goatcounter.url;
+      window.goatcounter.url = function (vars) {
+        const raw = buildURL.call(window.goatcounter, vars);
+        if (!raw) return raw;
+        try {
+          const url = new URL(raw);
+          url.searchParams.delete("q");
+          return url.toString();
+        } catch (_) { return undefined; }
+      };
       state = "active";
       window.goatcounter.count({ path: path, title: document.title, referrer: referrer, event: false });
       pending.splice(0).forEach(function (event) { window.goatcounter.count(event); });

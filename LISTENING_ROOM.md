@@ -28,8 +28,8 @@ The PDF timestamps are plain text. The website link in the PDF returns to a new 
 
 ## Analytics
 
-`analytics-config.js` accepts only a verified public GoatCounter site code; leave it empty to disable all optional analytics. Never put a secret or API key in this public file. The reader observes DNT and GPC. It counts aggregate visits, advancing playback milestones, PDF link clicks and wider-site navigation after activation. Playback counts describe media advancement rather than proof of human attention; a link click does not prove a completed download.
+`analytics-config.js` is configured with Nick’s confirmed public GoatCounter site code `trimicrocluster`; leave it empty to disable all optional analytics. Never put a secret or API key in this public file. The reader observes DNT and GPC. It counts aggregate visits, advancing playback milestones, PDF link clicks and wider-site navigation after activation. Playback counts describe media advancement rather than proof of human attention; a link click does not prove a completed download.
 
-Analytics code and setup notes are maintained separately from the player. No analytics endpoint is configured in the checked-in template.
+Analytics code and setup notes are maintained separately from the player. The configured account dashboard is https://trimicrocluster.goatcounter.com/.
 
 Do not upload private TMC source, sample packs, engineering archives, workspace files or local preview assets.

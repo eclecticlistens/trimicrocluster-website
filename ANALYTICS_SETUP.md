@@ -2,9 +2,11 @@
 
 ## Status
 
-The source is ready, but visitor collection is **disabled** because the current public `analytics-config.js` contains an empty site code. No GoatCounter account or endpoint was created or invented. No live visitor data has been collected or verified during implementation.
+Nick confirmed his GoatCounter public site code as `trimicrocluster` on 30 November 2026. The website configuration points to that account. The dashboard is https://trimicrocluster.goatcounter.com/.
 
-Activation needs only the **public site code from Nick's own GoatCounter account**. This is the part before `.goatcounter.com` in the account's address. Enter that code in `analytics-config.js`; never place an API key in client-side code. Keep collection of individual pageviews disabled in the account settings, so the dashboard remains aggregate.
+An empty `analytics-config.js` code still disables collection. Never put a password or API key in this public configuration. Keep individual pageview collection disabled in the account settings for aggregate statistics.
+
+The final listening page remains on the publication branch pending the final WAV release upload. Listening milestones can be verified against the live account after that upload and publication.
 
 ## Integration
 
@@ -41,7 +43,7 @@ GoatCounter's documentation explains that its normal statistics are aggregate an
 
 The focused implementation tests passed without network requests. They covered forward seeks, large jumps without seeking events, pauses, buffering, mute/unmute, playback-rate changes, loop-position wraps, milestone deduplication, empty-code disabling, DNT/GPC disabling, event-name filtering, early-event queueing, stripped query strings/referrer paths and script-load failure. JavaScript syntax was checked separately. No test events were sent to a real analytics account.
 
-Once the real code is supplied and published, verify the page and one deliberate playback/link event in the account dashboard. This is the outstanding end-to-end check.
+After publishing the final listening page and uploading the WAV, verify a deliberate playback/link event in the account dashboard. This is the outstanding end-to-end check.
 
 ## WAV hosting
 
