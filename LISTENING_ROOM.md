@@ -10,7 +10,7 @@ Host the final 21-page PDF in the website repository at:
 A same-origin PDF supports inline display. The page also offers Open full PDF and Download PDF for browsers with limited embedded-PDF support.
 
 Attach the unchanged final WAV to public release tag `studies-in-algorithmic-composition-vol-01` using the exact asset name:
-`TMC_Studies_in_Algorithmic_Composition_Vol_01_Take_01.wav`
+`2026-11-30_105826_000.wav`
 
 The publication source is `2026-11-30_105826_000.wav`: 24-bit / 48 kHz stereo PCM, 1637.865333 seconds, 471705292 bytes. Preserve its samples and channel order. Do not transcode to MP3 or add a compressed fallback. The WAV exceeds GitHub's individual repository-file limit, so it belongs in release assets rather than Git history.
 
