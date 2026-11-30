@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "title": "Studies in Algorithmic Composition — Take 01",
+  "sourceAudio": "2026-11-30_105826_000.wav",
+  "duration": 1637.8653333333334,
+  "precisionSeconds": 1,
+  "timingNote": "Times follow the published WAV. Allow approximately one second for alignment between the recorder and instrument logs. These are listening guides, not isolated stems.",
+  "cues": [
+    {
+      "id": "opening",
+      "time": 0,
+      "end": 25,
+      "displayTime": "00:00",
+      "title": "Six musicians, two acoustic rooms",
+      "subsystem": "TMC",
+      "layer": "Ensemble",
+      "text": "Drone and SubHarm establish the foundation; Rings/Cells and three Tonal voices add gestures, phrases and sustained tones. Listen for the live ensemble and older sounds returning through the separate tape room.",
+      "pdfPage": 4
+    },
+    {
+      "id": "labdanum-root",
+      "time": 88.722,
+      "end": 113.722,
+      "displayTime": "01:29",
+      "title": "Labdanum moves higher",
+      "subsystem": "COND",
+      "layer": "Harmony",
+      "text": "COND raises the root of the Labdanum pitch world by two semitones. Listen for new material settling around the higher harmonic reference while existing tails continue.",
+      "pdfPage": 11
+    },
+    {
+      "id": "tape-room-tail",
+      "time": 271.638,
+      "end": 316.634,
+      "displayTime": "04:32",
+      "title": "The tape-room tail carries on",
+      "subsystem": "GC / Reflex B",
+      "layer": "Tape room",
+      "text": "Around 04:43, the sampled feed into the tape room closes while its reverb return continues to decay. Listen for remembered sound lingering after its input has stopped.",
+      "pdfPage": 18
+    },
+    {
+      "id": "shimmer",
+      "time": 372.078,
+      "end": 389.897,
+      "displayTime": "06:12",
+      "title": "A brief Shimmer passage",
+      "subsystem": "AOS / TRI",
+      "layer": "Ensemble",
+      "text": "The ensemble enters its longest observed Shimmer passage, lasting about 18 seconds. Listen for a change in activity and contrast; each musician interprets the shared state in its own way.",
+      "pdfPage": 7
+    },
+    {
+      "id": "harmonium",
+      "time": 551.639,
+      "end": 576.639,
+      "displayTime": "09:12",
+      "title": "Harmonium joins Tonal 3",
+      "subsystem": "FG / Tonal 3",
+      "layer": "Tonal 3",
+      "text": "This is the first logged Harmonium note from Tonal 3 after its sound change. Listen for its sustained colour alongside the other layers.",
+      "pdfPage": 9
+    },
+    {
+      "id": "orris",
+      "time": 615.801,
+      "end": 640.801,
+      "displayTime": "10:16",
+      "title": "A new pitch world: Orris",
+      "subsystem": "COND",
+      "layer": "Harmony",
+      "text": "COND changes the shared pitch world from Labdanum to Orris while keeping the same root. Listen for the relationships between new notes to change as earlier sound decays.",
+      "pdfPage": 11
+    },
+    {
+      "id": "piano-and-dyad",
+      "time": 760.546,
+      "end": 782.538,
+      "displayTime": "12:41",
+      "title": "Piano Soft and a Harmonium dyad",
+      "subsystem": "FG / Tonals 1 and 3",
+      "layer": "Tonals 1 and 3",
+      "text": "Tonal 1 begins its logged Piano Soft passage. Around 12:52, two Harmonium voices in Tonal 3 overlap for about 11 seconds, offering a sustained counterweight to the piano.",
+      "pdfPage": 9
+    },
+    {
+      "id": "choir",
+      "time": 791.207,
+      "end": 816.207,
+      "displayTime": "13:11",
+      "title": "The choir voice begins",
+      "subsystem": "FG / Tonal 2",
+      "layer": "Tonal 2",
+      "text": "This is the first logged note from Tonal 2 using Dyn Evo Choir Fast. The sound was selected earlier; this marker follows the actual note start, so listen for the choir entering the texture here.",
+      "pdfPage": 8
+    },
+    {
+      "id": "muted-space",
+      "time": 893.37,
+      "end": 918.37,
+      "displayTime": "14:53",
+      "title": "Rings/Cells selects Muted Space",
+      "subsystem": "FG / Rings",
+      "layer": "Rings / Cells",
+      "text": "FG commits the Muted Space sound for Rings/Cells. This marks the sound choice; listen for its effect on the following resonant cell gestures rather than expecting a note exactly at the marker.",
+      "pdfPage": 8
+    },
+    {
+      "id": "gentle-vibes",
+      "time": 954.87,
+      "end": 979.87,
+      "displayTime": "15:55",
+      "title": "Gentle Vibes in Tonal 2",
+      "subsystem": "FG / Tonal 2",
+      "layer": "Tonal 2",
+      "text": "Tonal 2 plays its first logged Gentle Vibes note. Listen for the change from a choir-like colour to a struck, ringing voice within the developing ensemble.",
+      "pdfPage": 8
+    },
+    {
+      "id": "fender-rhodes",
+      "time": 1186.579,
+      "end": 1211.579,
+      "displayTime": "19:47",
+      "title": "Tonal 1 turns to Fender Rhodes",
+      "subsystem": "FG / Tonal 1",
+      "layer": "Tonal 1",
+      "text": "The first logged Fender Rhodes note marks another change in Tonal 1’s sound. Listen for the new electric-piano colour carrying the initiating phrases.",
+      "pdfPage": 8
+    },
+    {
+      "id": "reverse-memory",
+      "time": 1197.474,
+      "end": 1221.471,
+      "displayTime": "19:57",
+      "title": "A Tonal 3 memory returns backwards",
+      "subsystem": "GC / Softcut",
+      "layer": "Tonal 3 memory",
+      "text": "GC commands a Tonal 3 memory to play backwards at half speed through the tape room. Listen for its stretched contour and lower pitch against the live ensemble; the transport subsequently confirmed motion.",
+      "pdfPage": 13
+    },
+    {
+      "id": "dx7",
+      "time": 1457.945,
+      "end": 1482.945,
+      "displayTime": "24:18",
+      "title": "DX7 colour in Tonal 1",
+      "subsystem": "FG / Tonal 1",
+      "layer": "Tonal 1",
+      "text": "Tonal 1 starts its logged EPiano DX7 passage. Listen for a further change in the lead voice while the shared harmonic setting remains Orris.",
+      "pdfPage": 8
+    },
+    {
+      "id": "sweep-horns",
+      "time": 1607.202,
+      "end": 1632.202,
+      "displayTime": "26:47",
+      "title": "Sweep Horns near the close",
+      "subsystem": "FG / Tonal 2",
+      "layer": "Tonal 2",
+      "text": "Tonal 2 plays its first logged Sweep Horns note near the end of this master. Listen for the late change of colour within the closing fade.",
+      "pdfPage": 8
+    }
+  ]
+}

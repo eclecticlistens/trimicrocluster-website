@@ -1,2 +1,3 @@
-/* Set to the public site code from your own GoatCounter account. Empty = analytics disabled. Never put an API key here. */
+/* Paste only the public site code from Nick's own GoatCounter account. */
+/* Empty means disabled. Never enter an API key or invent an account code. */
 window.TMC_ANALYTICS_CODE = "";
